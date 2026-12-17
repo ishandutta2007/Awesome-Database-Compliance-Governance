@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Compliance](https://mongodb.com)**  
-
-  Built-in enterprise security and compliance controls for MongoDB Atlas offering automated database auditing, client-side field-level encryption (CSFLE), queryable encryption, and HIPAA/SOC 2/GDPR attestations.
-
-
-
-- **[Vanta](https://vanta.com)**  
-
-  Automated security and compliance platform that continuously monitors cloud databases, access controls, encryption settings, and backup policies for SOC 2, ISO 27001, HIPAA, and GDPR readiness.
-
-
-
-- **[Drata](https://drata.com)**  
-
-  Continuous compliance automation platform integrating directly with cloud database providers to collect real-time audit evidence, monitor configuration drift, and enforce least-privilege access.
-
-
-
-- **[Secureframe](https://secureframe.com)**  
-
-  Automated governance, risk, and compliance (GRC) platform providing continuous database security checks, automated evidence collection, and policy enforcement across multi-cloud environments.
-
-
-
-- **[Sprinto](https://sprinto.com)**  
-
-  Cloud-native compliance automation platform designed to track database encryption, access reviews, and security controls across relational and NoSQL data stores.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise trust intelligence and data governance platform offering automated data discovery, privacy rights automation (DSAR), data retention enforcement, and regulatory compliance workflows.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Cloud-native database security and governance plane providing identity-aware access control, real-time query monitoring, dynamic data masking, and automated compliance auditing without code changes.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-driven data intelligence platform specializing in deep PII discovery, data classification, privacy governance, and compliance posture management across structured and unstructured databases.
-
-
-
-- **[Wiz (DSPM)](https://wiz.io)**  
-
-  Cloud security and Data Security Posture Management (DSPM) platform that scans cloud databases for exposed sensitive data, misconfigurations, over-privileged identities, and compliance violations.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  Cloud-native Data Loss Prevention (DLP) platform using machine learning detectors to discover, classify, redact, and alert on PII, PHI, and secrets stored inside databases and SaaS data stores.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Wiz (DSPM)](https://wiz.io)** | Cloud security and Data Security Posture Management (DSPM) platform that scans cloud databases for exposed sensitive data, misconfigurations, over-privileged identities, and compliance violations. | Starts at ~$24,000/year (entry-level up to ~100 workloads) | No self-serve free tier; guided Proof of Concept (PoC) trial available via sales | $32B valuation (acquired by Google Cloud; ~$500M–$750M ARR) |
+| **[MongoDB Atlas Compliance](https://mongodb.com)** | Built-in enterprise security and compliance controls for MongoDB Atlas offering automated database auditing, client-side field-level encryption (CSFLE), queryable encryption, and HIPAA/SOC 2/GDPR attestations. | Flex tier starts at $8–$30/month; Dedicated M10 starts at $0.08/hour (~$58+/month) | Free forever M0 tier: 512 MB storage, shared RAM/vCPU, 500 max connections, 100 ops/sec, 1 cluster/project | ~$21B–$25B market cap (NASDAQ: MDB; ~$2.5B–$2.93B TTM revenue) |
+| **[OneTrust](https://onetrust.com)** | Enterprise trust intelligence and data governance platform offering automated data discovery, privacy rights automation (DSAR), data retention enforcement, and regulatory compliance workflows. | Starts at $10,000/year (annual platform minimum) | No self-serve free tier; sales-coordinated Proof of Concept (PoC) only | $4.5B valuation (~$500M+ ARR) |
+| **[Vanta](https://vanta.com)** | Automated security and compliance platform that continuously monitors cloud databases, access controls, encryption settings, and backup policies for SOC 2, ISO 27001, HIPAA, and GDPR readiness. | Starts at $7,500–$12,000/year (Essentials tier, single framework) | No self-serve free tier; limited-time PoC/trial via sales-assisted onboarding | $4.15B–$4.2B valuation (~$300M ARR) |
+| **[Drata](https://drata.com)** | Continuous compliance automation platform integrating directly with cloud database providers to collect real-time audit evidence, monitor configuration drift, and enforce least-privilege access. | Starts at $7,500–$10,000/year (Foundation/Startup tier, single framework) | No self-serve free tier; demo and sales-assisted evaluation only | $2B valuation ($328M total funding; ~$30M+ ARR at Series C) |
+| **[BigID](https://bigid.com)** | AI-driven data intelligence platform specializing in deep PII discovery, data classification, privacy governance, and compliance posture management across structured and unstructured databases. | Starts at ~$25,000/year (entry-level/foundation scope) | No self-serve free tier; custom PoC or risk assessment via sales/AWS Marketplace | $1B valuation (~$100M+ ARR) |
+| **[Secureframe](https://secureframe.com)** | Automated governance, risk, and compliance (GRC) platform providing continuous database security checks, automated evidence collection, and policy enforcement across multi-cloud environments. | Fundamentals plan starts at $7,500/year (single framework) | No self-serve free tier; guided walkthrough/PoC via sales | ~$224M+ est. valuation ($79M total funding) |
+| **[Sprinto](https://sprinto.com)** | Cloud-native compliance automation platform designed to track database encryption, access reviews, and security controls across relational and NoSQL data stores. | Foundation tier starts at $6,000–$8,000/year (single framework) | No self-serve free tier; virtual configured demo via sales | ~$100M+ est. valuation ($31.8M total funding; ~$7.3M+ ARR) |
+| **[Nightfall AI](https://nightfall.ai)** | Cloud-native Data Loss Prevention (DLP) platform using machine learning detectors to discover, classify, redact, and alert on PII, PHI, and secrets stored inside databases and SaaS data stores. | Enterprise contracts start at ~$12,000/year (median ~$25,000/year) | Free developer API tier (3 GB scanned data/month); 7-day Proof of Value (POV) trial via sales | ~$60.3M total funding (~$25M–$35M est. revenue) |
+| **[Cyral](https://cyral.com)** | Cloud-native database security and governance plane providing identity-aware access control, real-time query monitoring, dynamic data masking, and automated compliance auditing without code changes. | Starts at $50/month (base entry); ~$525/database/month for full monitoring | Free trial available for enterprise evaluation (contact sales to provision) | ~$41.1M–$46M total funding (~$3M–$9.6M est. ARR; acquired by Varonis in 2025) |
 
 
 
